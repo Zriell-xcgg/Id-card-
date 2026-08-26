@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      width: 100%;
+      min-height: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      color: white;
+      font-family: sans-serif;
+      background: black;
+    }
+
+    /* Background video tetap normal */
+    video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+      transform: rotate(180deg)
+    }
+
+    /* SEMUA ISI HALAMAN DIBALIK 180 DERAJAT */
+    .page {
+      transform: rotate(180deg);
+      transform-origin: center center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .profil {
+      width: 200px;
+      height: 200px;
+      border: 2px solid white;
+      margin: 140px auto 0;
+      border-radius: 50%;
+      background-image: url('zril.png');
+      background-size: cover;
+      background-position: center;
+      transition: all 0.3s ease;
+    }
+
+    .profil:hover {
+      transform: scale(1.5);
+      border-color: #ff4757;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+      cursor: pointer;
+    }
+
+    .nab {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .desk {
+      text-align: justify;
+      border: 3px dashed white;
+      padding: 15px;
+      margin-top: 130px;
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+    }
+
+    .tombol {
+      display: block;
+      height: 60px;
+      width: 170px;
+      padding: 20px;
+      border: 2px solid white;
+      background-color: white;
+      border-radius: 8px;
+      color: black;
+      text-decoration: none;
+      text-align: center;
+      font-weight: bold;
+      margin: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <video autoplay muted loop playsinline>
+    <source src="bg.mp4" type="video/mp4">
+  </video>
+
+  <div class="page">
+
+    <div>
+      <a href="haha.html" class="tombol">
+        Bankainya Habis😹
+      </a>
+    </div>
+
+    <div class="profil"></div>
+
+    <div class="nab">
+      <h3><strong>Wildansyah Azril Ilham Habyby</strong></h3>
+      <p>Absen : 45</p>
+      <p>XI RPL</p>
+    </div>
+
+    <div class="desk">
+      <p>
+        Assalamualaikum, Perkenalkan nama saya Wildansyah Azril Ilham Habyby
+        yang biasa dipanggil Azril/Wildan, saya suka bermain game terutama
+        Mobile Legend ya, bisa diliat dari background web itu tentang apa hhe,
+        udah mau reset season masih glory 68 karena jarang main gada temen
+        klo dulu season kurang 70 hari aja udah immo
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
